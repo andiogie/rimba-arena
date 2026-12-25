@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Rimba Arena</title>
+<meta name="claude:search" content="Rimba Arena is a small 3 versus 3 browser MOBA against computer players. Pick one of five heroes or make your own with a picture and three skills, then destroy the enemy tower and base. Angled 2.5D jungle view with touch and keyboard controls.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body><div id="g"><canvas></canvas>
+<div id="joy"><div id="knob"></div></div>
+<div id="sk"><button></button><button></button><button></button><button id="pulang">Pulang (B)</button></div>
+<div id="menu" class="layar"><h1>Rimba Arena</h1><p id="hasil">Pilih hero, lalu bertanding 3 vs 3.</p><div id="list"></div><div id="info" style="max-width:420px;margin:auto;text-align:left;line-height:1.5"></div>
+<p><button id="go">vs AI</button> <button disabled>PvP (segera)</button> <button id="baru">Buat hero</button> <button class="atur">Pengaturan</button></p><p><button data-buka="#saran">Kritik &amp; saran</button> <button data-buka="#dukung">Dukung</button></p></div>
+<div id="form" class="layar"><h2>Buat hero</h2>
+<div><input id="n" placeholder="Nama hero" maxlength="12"><label>Gambar PNG <input id="img" type="file" accept="image/*"></label></div>
+<div><label>Darah <input id="hp" type="number" value="600"></label><label>Serang <input id="atk" type="number" value="40"></label><label>Jangkauan <input id="rg" type="number" value="150"></label></div>
+<div id="sks"></div><p id="skor"></p><p><button id="simpan">Simpan hero</button> <button id="batal">Kembali</button></p></div>
+<div id="awal" class="layar"><h1>Rimba Arena</h1><p>Ketuk di mana saja untuk menyalakan suara.</p><p><button id="tamu">Coba dulu (tamu)</button></p><p><button disabled>Masuk dengan Google (segera)</button></p><p><button class="atur">Pengaturan</button></p><p><button data-buka="#saran">Kritik &amp; saran</button> <button data-buka="#dukung">Dukung</button></p></div>
+<div id="set" class="layar" style="display:none"><h2>Pengaturan</h2><p><button id="suara">Suara: nyala</button></p><details><summary>Pembuat</summary><p id="pembuat"></p></details><details><summary>Tentang</summary><p>MOBA mini 3 vs 3 berbasis web. Versi prototipe, lawan masih AI.</p></details><details><summary>Privasi dan konten</summary><p>Versi ini belum punya akun. Kritik dan saran dikirim lewat aplikasi emailmu. Hero buatanmu dan gambarnya disimpan di browser perangkat ini saja. Unggah hanya gambar buatanmu sendiri atau yang boleh kamu pakai.</p></details><p><button id="tutup">Kembali</button></p></div>
+<div id="saran" class="layar" style="display:none"><h2>Kritik dan saran</h2><p><textarea id="teks" rows="5" maxlength="1000" placeholder="Tulis masukanmu"></textarea></p><p id="info-saran"></p><p><button id="kirim">Kirim lewat email</button> <button class="tutup">Kembali</button></p></div>
+<div id="dukung" class="layar" style="display:none"><h2>Dukung pembuat</h2><p><a id="saweria" target="_blank" rel="noopener">Saweria</a></p><p><a id="trakteer" target="_blank" rel="noopener">Trakteer</a></p><p id="info-dukung"></p><p><button class="tutup">Kembali</button></p></div></div>
+<script src="config.js"></script>
+<script src="hero.js"></script>
+<script src="suara.js"></script>
+<script src="game.js"></script>
+<script src="menu.js"></script>
+</body></html>
